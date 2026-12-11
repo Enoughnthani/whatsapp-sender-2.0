@@ -1,0 +1,30 @@
+test_bad_delay (test_project.CampaignTests.test_bad_delay) ... ok
+test_db_inserts_job (test_project.CampaignTests.test_db_inserts_job) ... ok
+test_empty (test_project.CampaignTests.test_empty) ... ok
+test_missing_attachment (test_project.CampaignTests.test_missing_attachment) ... ok
+test_no_consent (test_project.CampaignTests.test_no_consent) ... ok
+test_preview (test_project.CampaignTests.test_preview) ... ok
+test_save (test_project.CampaignTests.test_save) ... ok
+test_unknown_variable (test_project.CampaignTests.test_unknown_variable) ... ok
+test_active_flag (test_project.ConnectionTests.test_active_flag) ... ok
+test_closed_page (test_project.ConnectionTests.test_closed_page) ... ok
+test_no_page (test_project.ConnectionTests.test_no_page) ... ok
+test_review_requires_connection (test_project.ConnectionTests.test_review_requires_connection) ... ok
+test_review_url (test_project.ConnectionTests.test_review_url) ... ok
+test_visible_chat (test_project.ConnectionTests.test_visible_chat) ... ok
+test_csv (test_project.ContactTests.test_csv) ... ok
+test_duplicates (test_project.ContactTests.test_duplicates) ... ok
+test_invalid_phone (test_project.ContactTests.test_invalid_phone) ... ok
+test_missing_header (test_project.ContactTests.test_missing_header) ... ok
+test_no_consent (test_project.ContactTests.test_no_consent) ... ok
+test_xlsx_blank_column (test_project.ContactTests.test_xlsx_blank_column) ... ok
+test_expired (test_project.LicenseTests.test_expired) ... ok
+test_string_date (test_project.LicenseTests.test_string_date) ... ok
+test_valid_through_expiry_day (test_project.LicenseTests.test_valid_through_expiry_day) ... ok
+test_wrong_machine (test_project.LicenseTests.test_wrong_machine) ... ok
+test_wrong_username (test_project.LicenseTests.test_wrong_username) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.013s
+
+OK
